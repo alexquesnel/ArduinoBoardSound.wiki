@@ -1,4 +1,8 @@
 # Project Proposal
+## Summary:
+At Loyola High School, in the new wing, there are boards that control sound, lights, blinds, etc. However, they are 
+primitive and our goal is to improve their usefulness. As a group, our goal is to recreate the sound function, and then to add a level of sound to the program. 
+
 ### Primary Objective:
 Our first objective is to reproduce the existing sound system in the room. We will need the arduino board to, at 
 the push of a button, turn on the audio and play the file "audio on" or turn off the audio and play the file "audio off" 
