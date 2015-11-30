@@ -1,3 +1,6 @@
+# Team
+Composed of Alexandre Quesnel, Matthias Lee Poy-Paxman and Bryan Catudal
+
 # Project Proposal
 ## Summary:
 At Loyola High School, in the new wing, there are boards that control sound, lights, blinds, etc. However, they are 
