@@ -1,5 +1,6 @@
 # Team
-**Composed of Alexandre Quesnel, Matthias Lee Poy-Paxman and Bryan Catudal**
+
+Composed of Alexandre Quesnel, Matthias Lee Poy-Paxman and Bryan Catudal
 
 # Project Proposal
 
