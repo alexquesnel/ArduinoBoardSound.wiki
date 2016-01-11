@@ -2,6 +2,8 @@
 
 Composed of Alexandre Quesnel, Matthias Lee Poy-Paxman and Bryan Catudal
 
+Computer Programming 4-1, 2015-2016 LHS
+
 # Project Proposal
 
 ## Summary:
