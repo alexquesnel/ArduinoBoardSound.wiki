@@ -1,6 +1,6 @@
 # Team
 
-Composed of Alexandre Quesnel, Matthias Lee Poy-Paxman and Bryan Catudal
+Composed of Bryan Catudal, Matthias Lee Poy-Paxman, and Alexandre Quesnel
 
 Computer Programming 4-1, 2015-2016 LHS
 
