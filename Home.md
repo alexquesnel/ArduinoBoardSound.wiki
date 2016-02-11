@@ -18,3 +18,6 @@ Also, at the push of a third button, a scale is played, mimicking a sound that w
 ### Secondary Objective: 
 We'd like to be able to increase, decrease or mute the volume straight from the Arduino board. Using buttons, we will increase the level of decibels (dB) emitted by the speaker connected to the Arduino board. This is yet to be accomplished. 
 
+### Tests Done In Class:
+
+We have successfully managed to turn on and off a light using the actual "Audio Amp" button from the existing boards in classrooms. Trying to turn on and off sound using this existing sound system, however, is yet to be accomplished.
